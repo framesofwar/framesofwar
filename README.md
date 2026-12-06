@@ -1,3 +1,42 @@
-hi wip again
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>pretending i · never saw that</sub></p>
+<h1>simon󠀠 or 󠀠any</h1>
+<h2>.</h2>
+<p>@ emblem and cris · my best buddies </p>
+<p><strong>.</strong></p>
+<p><a href="https://github.com/framesofwar">GitHub</a> &nbsp;·&nbsp; <a href="https://github.blog">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/281307489?s=400&u=d532a6d7448cdcec40c67ed6c95d9946ecfd878b&v=4" width="180" alt="The Creep GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<p><sub>prof. diagnosed with a severe sad & ocd · as well as suffer from severe photophobia · which causes bright lights to be extremely uncomfortable and painful for me </sub></p>
+
+<table width="100%">
+<tr>
+<td width="34%" valign="top"><h3>pony town</h3><p>i block freely · i'm friendly · mostly with friends · c*h freely</p></td>
+
+
+
+<td width="34%" valign="top"><h3>me</h3><p>refer to me as simon or si · or any name you come up with that i approve</p></td>
+
+<td width="34%" valign="top"><h3>info</h3><p>bigender · he/him preferred · use any but they/them</p></td>
+</tr>
+</table>
+
+<p><sub>ex-friend's dni</sub></p>
+
+<h2> .𓏻 ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎  ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎friendly friend‎ ‎‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎‎‎‎.𓏻 </h2>
+
+<hr />
+
+<p align="center"><sub>this shit · took me so long <a 
 
   
