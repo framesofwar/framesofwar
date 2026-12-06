@@ -8,9 +8,7 @@
 <h2>.</h2>
 <p>@ emblem and cris · my best buddies </p>
 <p><strong>.</strong></p>
-<p><a href="https://github.com/framesofwar">GitHub</a> &nbsp;·&nbsp; <a href="https://github.blog">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
+<td width="37%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/281307489?s=400&u=d532a6d7448cdcec40c67ed6c95d9946ecfd878b&v=4" width="180" alt="The Creep GitHub avatar" />
 </td>
 </tr>
