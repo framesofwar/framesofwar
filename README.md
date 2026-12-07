@@ -5,8 +5,9 @@
 <td width="64%" valign="middle">
 <p><sub>pretending i · never saw that</sub></p>
 simon󠀠 or 󠀠any
+ 
 </h2>.</h2>
-<p>@ emblem and cris · my best buddies </p>
+<p>.</p>
 <p><strong>.</strong></p>
 <td width="37%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/281307489?s=400&u=d532a6d7448cdcec40c67ed6c95d9946ecfd878b&v=4" width="180" alt="The Creep GitHub avatar" />
