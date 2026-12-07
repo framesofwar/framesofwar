@@ -6,7 +6,6 @@
 <p><sub>pretending i · never saw that</sub></p>
 simon󠀠 or 󠀠any
 <h2>.</h2>
-<h2>.</h2>
 <p>freshman</p>
 <p><strong>.</strong></p>
 <td width="37%" valign="middle" align="center">
