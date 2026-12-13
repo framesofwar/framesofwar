@@ -4,7 +4,7 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>pretending i · never saw that</sub></p>
-simon󠀠 or 󠀠any
+simon󠀠/steve or 󠀠any
 <h2>.</h2>
 <p>be warned im a very anxious person</p>
 <p><strong>.</strong></p>
