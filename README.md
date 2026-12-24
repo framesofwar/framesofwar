@@ -1,6 +1,6 @@
 I NEED marvel friends n just friends in general pls, bmf pretty please i promise im cool ok,,
 
-im not a yumeshipper, i'm a c-link (coping-link) and fictkin but im  very possessive of steve rogers ok? sorry. doubles dni
+im not a yumeshipper, i'm a c-link (coping-link) and kin but im  very possessive of steve rogers ok? sorry. doubles dni
 <div align="center">
 
 <table width="100%">
