@@ -1,4 +1,5 @@
 I NEED marvel friends n just friends in general pls, bmf pretty please i promise im cool ok,,
+im not a yumeshipper, im just very possessive of steve ok sorry. doubles dni
 <div align="center">
 
 <table width="100%">
