@@ -5,7 +5,7 @@ bmf pretty please i promise im cool ok,,
 <tr>
 <td width="64%" valign="middle">
 <p><sub>pretending i · never saw that</sub></p>
-steve/rogers or 󠀠simon
+steve/rogers or 󠀠sintz
 <h2>.</h2>
 <p>be warned im a very anxious person</p>
 <p><strong>.</strong></p>
