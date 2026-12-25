@@ -24,7 +24,7 @@ steve/rogers or 󠀠sintz
 
 
 
-<td width="34%" valign="top"><h3>me</h3><p>refer to me as steve or rogers · simon or any name you come up with that i approve</p></td>
+<td width="34%" valign="top"><h3>me</h3><p>refer to me as steve or rogers · sintz or any name you come up with that i approve</p></td>
 
 <td width="34%" valign="top"><h3>info</h3><p>bigender · he/him preferred · use any but they/them</p></td>
 </tr>
