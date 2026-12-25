@@ -1,4 +1,4 @@
-I NEED marvel friends n just friends in general pls, bmf pretty please i promise im cool ok,,
+bmf pretty please i promise im cool ok,,
 <div align="center">
 
 <table width="100%">
