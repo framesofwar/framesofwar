@@ -37,6 +37,8 @@ steve/rogers or 󠀠sintz
 
 <p align="center"><sub>this shit · took me so long <a 
 
+                                                    
+
 
 <p align="center"><img width="165" height="171" alt="image" src="https://github.com/user-attachments/assets/3ac1f72b-f2a6-4c49-a437-4eaa67c309d5" />
 
