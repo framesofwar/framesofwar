@@ -37,10 +37,10 @@ steve/rogers or 󠀠sintz
 
 <p align="center"><sub>this shit · took me so long <a 
 
-                                                    
+                                                 .   
 
 
-<p align="center"><img width="165" height="171" alt="image" src="https://github.com/user-attachments/assets/3ac1f72b-f2a6-4c49-a437-4eaa67c309d5" />
+<p align="center"><img width="265" height="271" alt="image" src="https://github.com/user-attachments/assets/3ac1f72b-f2a6-4c49-a437-4eaa67c309d5" />
 
 <p align="center"> AWESOME ART OF STEVE MADE BY @blitzy-lsoslo IM CRYING AND SHAKING WITH JOY MSHSJSHUDGUSM OMG MY GOD I LOVE STEVE SO MUCH THIS IS SO AWESOME THANK YOU SO MUCH BLITZ BRO IM GOING TO EXPLODE
 
